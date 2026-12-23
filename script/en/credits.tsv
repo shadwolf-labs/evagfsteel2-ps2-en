@@ -1,0 +1,209 @@
+card	role_right	name_x	y	glyph	ink	ja_role	ja_name	role	name	note
+00	0	320	239	16	w		キャスト		^Cast	
+01	221	250	107	16	w	碇シンジ	緒方恵美	Shinji Ikari	Megumi Ogata	
+01	221	250	135	16	w	綾波レイ	林原めぐみ	Rei Ayanami	Megumi Hayashibara	
+01	221	250	163	16	w	惣流・アスカ・ラングレー	宮村優子	Asuka Langley Soryu	Yuko Miyamura	
+01	221	250	191	16	w	渚カオル	石田彰	Kaworu Nagisa	Akira Ishida	
+02	421	450	107	16	w	鈴原トウジ	関智一	Toji Suzuhara	Tomokazu Seki	
+02	421	450	135	16	w	相田ケンスケ	岩永哲哉	Kensuke Aida	Tetsuya Iwanaga	
+02	421	450	163	16	w	葛城ミサト	三石琴乃	Misato Katsuragi	Kotono Mitsuishi	
+02	421	450	191	16	w	赤木リツコ	山口由里子	Ritsuko Akagi	Yuriko Yamaguchi	
+02	421	450	219	16	w	洞木ヒカリ	岩男潤子	Hikari Horaki	Junko Iwao	
+02	421	450	275	16	w	碇ゲンドウ	立木文彦	Gendo Ikari	Fumihiko Tachiki	
+02	421	450	303	16	w	冬月コウゾウ	清川元夢	Kozo Fuyutsuki	Motomu Kiyokawa	
+02	421	450	331	16	w	加持リョウジ	山寺宏一	Ryoji Kaji	Koichi Yamadera	
+03	200	230	107	16	w	伊吹マヤ	長沢美樹	Maya Ibuki	Miki Nagasawa	
+03	200	230	135	16	w	青葉シゲル	子安武人	Shigeru Aoba	Takehito Koyasu	
+03	200	230	163	16	w	日向マコト	結城比呂	Makoto Hyuga	Hiro Yuki	
+03	200	230	219	16	w	老教師	丸山詠二	Old Teacher	Eiji Maruyama	
+03	200	230	275	16	w	碇ユイ	林原めぐみ	Yui Ikari	Megumi Hayashibara	
+03	200	230	303	16	w	ペンペン	林原めぐみ	Pen Pen	Megumi Hayashibara	
+04	420	450	98	16	w	テレビの声	立木文彦	TV Voice	Fumihiko Tachiki	
+04	420	450	126	16	w	テレビの男（雅俊）	子安武人	TV Man (Masatoshi)	Takehito Koyasu	
+04	420	450	154	16	w	テレビの男（耕作）	結城比呂	TV Man (Kosaku)	Hiro Yuki	
+04	420	450	182	16	w	テレビの女（愛子）	長沢美樹	TV Woman (Aiko)	Miki Nagasawa	
+04	420	450	210	16	w	テレビの女（藤谷隊員）	山口由里子	TV Woman (Officer Fujitani)	Yuriko Yamaguchi	
+04	420	450	238	16	w	テレビ通販の外国人	子安武人	TV Shopping Foreigner	Takehito Koyasu	
+04	420	450	266	16	w	車内アナウンス	結城比呂	Train Announcer	Hiro Yuki	
+04	420	450	294	16	w	車内アナウンス	子安武人	Train Announcer	Takehito Koyasu	
+04	420	450	322	16	w	船内アナウンス	山寺宏一	Ship Announcer	Koichi Yamadera	
+04	420	450	350	16	w	レポーター	岩男潤子	Reporter	Junko Iwao	
+05	200	230	98	16	w	電話アナウンス音声	岩男潤子	Telephone Voice	Junko Iwao	
+05	200	230	126	16	w	田所教授	丸山詠二	Prof. Tadokoro	Eiji Maruyama	
+05	200	230	154	16	w	キャスター	結城比呂	Newscaster	Hiro Yuki	
+05	200	230	182	16	w	オオイズミ総理	清川元夢	Prime Minister Oizumi	Motomu Kiyokawa	
+05	200	230	210	16	w	校内放送	長沢美樹	School Announcer	Miki Nagasawa	
+05	200	230	238	16	w	BigAppleダイナー徳さん	立木文彦	Toku, Big Apple Diner	Fumihiko Tachiki	
+05	200	230	266	16	w	街ゆく紳士	清川元夢	Passing Gentleman	Motomu Kiyokawa	
+05	200	230	294	16	w	有閑マダム	長沢美樹	Lady of Leisure	Miki Nagasawa	
+05	200	230	322	16	w	映画Ａ監督	丸山詠二	Director of Film A	Eiji Maruyama	
+05	200	230	350	16	w	デンゼルワシトン	山寺宏一	Denzel Washiton	Koichi Yamadera	the misspelling is a joke in the original
+05	200	230	378	16	w	黒服の男	丸山詠二	Man in Black	Eiji Maruyama	
+06	420	450	98	16	w	ナレーション	山寺宏一	Narration	Koichi Yamadera	
+06	420	450	126	16	w	金パチ先生	山寺宏一	Mr. Kinpachi	Koichi Yamadera	
+06	420	450	154	16	w	はなこ	三石琴乃	Hanako	Kotono Mitsuishi	
+06	420	450	182	16	w	ひとし	結城比呂	Hitoshi	Hiro Yuki	
+06	420	450	210	16	w	はまだ	子安武人	Hamada	Takehito Koyasu	
+06	420	450	238	16	w	女子Ａ	長沢美樹	Girl A	Miki Nagasawa	
+06	420	450	266	16	w	女子Ｂ	山口由里子	Girl B	Yuriko Yamaguchi	
+06	420	450	294	16	w	代表ピエール	丸山詠二	Delegate Pierre	Eiji Maruyama	
+06	420	450	322	16	w	代表ジョージ	清川元夢	Delegate George	Motomu Kiyokawa	
+06	420	450	350	16	w	代表エンツォ	立木文彦	Delegate Enzo	Fumihiko Tachiki	
+06	420	450	378	16	w	ロボシンジ	緒方恵美	Robo-Shinji	Megumi Ogata	
+06_2	0	328	234	16	k		PC版 スタッフ		^PC Version Staff	
+07	296	344	181	16	w	作画監督	小原充	Animation Director	Mitsuru Obara	
+07	296	344	294	16	w	美　術	菅原清二	Art	Seiji Sugawara	
+08	266	321	105	16	w	原　画	浜津武広	Key Animation	Takehiro Hamatsu	
+08	266	321	130	16	w		牛島勇二		Yuji Ushijima	
+08	266	321	154	16	w		鈴木雄大		Yudai Suzuki	(?)
+08	266	321	178	16	w		堀井伸雄		Nobuo Horii	
+08	266	321	203	16	w		小森秀人		Hideto Komori	
+08	266	321	228	16	w		西村伸一		Shinichi Nishimura	
+08	266	321	252	16	w		村山公輔		Kosuke Murayama	(?)
+08	266	321	276	16	w		平川梨絵		Rie Hirakawa	
+08	266	321	301	16	w		滝本陽子		Yoko Takimoto	
+08	266	321	326	16	w		木下澄江		Sumie Kinoshita	
+08	266	321	350	16	w		吉田祐之		Hiroyuki Yoshida	(?)
+08	266	321	374	16	w		小原充		Mitsuru Obara	
+09	266	321	105	16	w	動　画	木下澄江	In-between Animation	Sumie Kinoshita	
+09	266	321	130	16	w		吉田祐之		Hiroyuki Yoshida	(?)
+09	266	321	154	16	w		滝本陽子		Yoko Takimoto	
+09	266	321	178	16	w		杉本伸寛		Nobuhiro Sugimoto	
+09	266	321	203	16	w		高橋純		Jun Takahashi	
+09	266	321	228	16	w		桑元瑞恵		Mizue Kuwamoto	
+09	266	321	252	16	w		長部州太		Shuta Osabe	(?)
+09	266	321	276	16	w		小林幸洋		Yukihiro Kobayashi	
+09	266	321	301	16	w		白石亜由美		Ayumi Shiraishi	
+09	266	321	326	16	w		富田浩章		Hiroaki Tomita	
+09	266	321	350	16	w		PAK PRO		PAK PRO	
+09	266	321	374	16	w		FAI		FAI	
+10	265	320	98	16	w	色指定	三橋曜子	Color Design	Yoko Mitsuhashi	(?)
+10	265	320	146	16	w	仕上げ	日比野仁	Finishing	Hitoshi Hibino	(?)
+10	265	320	170	16	w		福原なつこ		Natsuko Fukuhara	
+10	265	320	195	16	w		高谷知恵		Chie Takaya	(?)
+10	265	320	220	16	w		滝本いずみ		Izumi Takimoto	
+10	265	320	244	16	w		渡辺康子		Yasuko Watanabe	
+10	265	320	268	16	w		シャフト		Shaft	
+10	265	320	293	16	w		スタジオ九魔		Studio Kyuma	(?)
+10	265	320	318	16	w		ゴンゾデジメーション		Gonzo Digimation	
+10	265	320	342	16	w		ガイナックス		GAINAX	
+10	265	320	391	16	w	絵コンテ	橋本立郎	Storyboards	Ritsuro Hashimoto	spelled so by the game itself, card 17
+10	0	446	146	16	w		原田美耶		Miya Harada	
+10	0	446	170	16	w		小笠原優樹		Yuki Ogasawara	
+10	0	446	195	16	w		上西順士		Junji Uenishi	(?)
+10	0	446	220	16	w		大塚寛子		Hiroko Otsuka	
+11	264	321	129	16	w	コンピュータグラフィック監修	ちとせあやの	Computer Graphics Supervisor	Ayano Chitose	
+11	264	321	185	16	w	画面デザイン	江田恵一	Screen Design	Keiichi Eda	
+11	264	321	241	16	w	コンピュータグラフィックス	酒井寿一	Computer Graphics	Juichi Sakai	(?)
+11	264	321	325	16	w	風景写真	茂比一星人	Landscape Photos	Ichiseijin Mohi	(?)
+12	282	321	160	16	w	音 楽	鷺巣 詩郎	Music	Shiro Sagisu	
+12	0	326	236	16	w		歌『無限抱擁』		^Song: "Infinite Embrace"	
+12	295	311	264	16	w	作詞	及川眠子	Lyrics	Neko Oikawa	
+12	295	311	292	16	w	作曲	高橋洋子	Music	Yoko Takahashi	
+12	295	311	320	16	w	歌手	高橋洋子	Vocals	Yoko Takahashi	
+13	285	354	128	16	w	オーディオ演出	田中英行	Audio Director	Hideyuki Tanaka	
+13	285	354	184	16	w	録　　音	国分政嗣	Recording	Masatsugu Kokubu	(?)
+13	285	354	212	16	w		神保直史		Naofumi Jinbo	(?)
+13	285	354	240	16	w		AUDIO・タナカ		Audio Tanaka	
+13	285	354	295	16	w	スタジオ　	タバック	Studio	Tavac	
+13	285	354	352	16	w	キャスティング協力	好永信恵	Casting Assistance	Nobue Yoshinaga	(?)
+14	285	355	76	15	w	音響 / 効果音	堀口比呂志	Sound / Effects	Hiroshi Horiguchi	
+14	285	355	101	15	w	ディレクション	（有）ツーファイブ	Direction	Two-Five Ltd.	
+14	285	355	125	15	w		（株）GAINAX		GAINAX Co., Ltd.	
+14	285	355	174	15	w	効果音	丑山智一	Sound Effects	Tomokazu Ushiyama	
+14	285	355	199	15	w		今俊彦		Toshihiko Kon	
+14	285	355	223	15	w		平尾隆昌		Takamasa Hirao	
+14	0	160	315	15	w		　　　演奏会の曲		Concert Pieces	
+14	0	160	340	15	w		　　　　Vn：内山ふみ		Violin: Fumi Uchiyama	
+14	0	160	365	15	w		　　　　Vc：寺田達郎		Cello: Tatsuro Terada	
+14	0	160	389	15	w		　　　監修：藤原文吾		Supervisor: Bungo Fujiwara	
+14	0	355	315	15	w		スーパー内の魚屋の歌		Supermarket Fish Shop Song	
+14	0	355	340	15	w		曲名：おサカナぱらだいす		Title: "Fishy Paradise"	
+14	0	355	365	15	w		作詞：ローズ堀口		Lyrics: Rose Horiguchi	
+14	0	355	389	15	w		作曲：村木康生		Music: Yasuo Muraki	
+14	0	355	413	15	w		歌：松木仁美＆パラダイスボーイズ		Vocals: Hitomi Matsuki & Paradise Boys	
+15	285	355	119	16	w	パッケージイラスト	鶴巻和哉	Package Illustration	Kazuya Tsurumaki	
+15	285	355	203	16	w	宣　伝	岡田和美	Publicity	Kazumi Okada	
+15	285	355	231	16	w		宮下千鶴		Chizuru Miyashita	
+15	285	355	259	16	w	インターネット	真鍋義郎	Internet	Yoshiro Manabe	(?)
+15	285	355	343	16	w	イメージイラスト	赤井孝美	Image Illustration	Takami Akai	
+16	285	355	180	16	w	シナリオ補佐	小林信彦	Scenario Assistance	Nobuhiko Kobayashi	
+16	285	355	236	16	w	シナリオ大阪弁指導	神村靖宏	Osaka Dialect Coach	Yasuhiro Kamimura	
+16	285	355	292	16	w	イラスト着彩	外山昌平	Illustration Coloring	Shohei Toyama	
+17	285	355	136	16	w	製　作	久保田光俊	Production	Mitsutoshi Kubota	
+17	285	355	192	16	w	制作進行	長谷部涼	Production Coordinators	Ryo Hasebe	
+17	285	355	220	16	w		白石直子		Naoko Shiraishi	
+17	285	355	248	16	w		小林信彦		Nobuhiko Kobayashi	
+17	285	355	276	16	w		中丸知美		Tomomi Nakamaru	
+18	0	321	96	16	w		デバック		^Debugging	
+18	0	190	124	16	w		　　廣瀬大相		Daisuke Hirose	(?)
+18	0	190	152	16	w		　　直原昌幸		Masayuki Jikihara	(?)
+18	0	190	180	16	w		　　小倉由美子		Yumiko Ogura	
+18	0	190	208	16	w		　　野亦美好		Miyoshi Nomata	(?)
+18	0	355	124	16	w		白石和子		Kazuko Shiraishi	
+18	0	355	152	16	w		関 秀雄		Hideo Seki	
+18	0	355	180	16	w		山田弘子		Hiroko Yamada	
+18	0	355	208	16	w		徳道健太郎		Kentaro Tokumichi	
+18	0	321	234	10	w		手伝って頂いた皆様、ありがとうございました。		^Thank you to everyone who helped.	
+18	285	355	328	16	w	販売協力	（株）ブロッコリー	Sales Support	Broccoli Co., Ltd.	
+18	285	355	384	16	w	営業補佐	神村典子	Sales Assistance	Noriko Kamimura	
+19	301	373	196	16	w	プロデューサー	武田康廣	Producer	Yasuhiro Takeda	
+19	301	373	280	16	w	監督・脚本	橋本立郎	Director / Script	Ritsuro Hashimoto	
+20	0	322	237	16	k		“ PlayStation 2 ”版 スタッフ		^"PlayStation 2" Version Staff	
+21	284	355	89	16	w	プログラム	亀井尚久	Programming	Naohisa Kamei	
+21	284	355	117	16	w		立野井壮司		Soji Tatenoi	(?)
+21	284	355	145	16	w		大倉満（株式会社日進研）		Mitsuru Okura (Nisshinken)	(?)
+21	284	355	173	16	w		山口武夫（株式会社日進研）		Takeo Yamaguchi (Nisshinken)	
+21	284	355	229	16	w	グラフィック	高屋敷哲	Graphics	Tetsu Takayashiki	(?)
+21	284	355	257	16	w		角屋靖子		Yasuko Kadoya	
+21	284	355	285	16	w		大場慎吾		Shingo Oba	
+22	284	355	88	16	w	サポート	清水智也	Support	Tomoya Shimizu	
+22	284	355	117	16	w		中山創達		Sotatsu Nakayama	(?)
+22	284	355	145	16	w		高嶋奈緒子		Naoko Takashima	
+23	185	215	88	15	w	作画リファイン　　　	　スタジオ雲雀	Animation Refining	Studio Hibari	
+23	185	215	137	15	w	作画監督　　　	　田中 穣	Animation Directors	Jo Tanaka	(?)
+23	185	215	162	15	w		　森川 均		Hitoshi Morikawa	
+23	185	215	186	15	w		　岩佐とも子		Tomoko Iwasa	
+23	185	215	235	15	w	立ちキャラ原画　　　	　森川 均	Character Key Art	Hitoshi Morikawa	
+23	185	215	284	15	w	原画トレス　　　	　岸川麻美	Key Art Tracing	Asami Kishikawa	
+23	185	215	308	15	w		　小林亜由美		Ayumi Kobayashi	
+23	185	215	333	15	w		　田島祐佳		Yuka Tajima	
+23	185	215	357	15	w		　田代雅子		Masako Tashiro	
+23	185	215	382	15	w		　原口夏希		Natsuki Haraguchi	
+23	0	363	284	14	k		樋口博美		Hiromi Higuchi	
+23	0	363	308	14	k		廣瀬智仁		Tomohito Hirose	
+23	0	363	333	14	k		幸野浩仁		Hirohito Kono	(?)
+23	0	363	357	14	k		吉田瑞紀		Mizuki Yoshida	
+24	379	454	94	14	w	スキャン	加納春奈	Scanning	Haruna Kano	
+24	379	454	118	14	w		安田雅美		Masami Yasuda	
+24	379	454	154	14	w	ＣＧ監修	ＭＩＫＥ	CG Supervisor	MIKE	
+24	379	454	203	14	w	グラフィッカー	じゃんぐるオカベエ	Graphics	Jungle Okabe	
+24	379	454	228	14	w		慈恩大		Jion Dai	(?) pen name
+24	379	454	252	14	w		闇焔龍		Anenryu	(?) pen name
+24	379	454	277	14	w		コテ・メンドーダ		Kote Mendoda	
+24	379	454	301	14	w		龍戦士凱		Ryusenshi Gai	(?) pen name
+24	379	454	326	14	w		ＢＯＢ		BOB	
+24	379	454	350	14	w		Yn_red		Yn_red	
+24	379	454	375	14	w		simk		simk	
+24	379	454	399	14	w		工藤雄飛		Yuhi Kudo	(?)
+25	276	347	94	16	w	美術	ジェーシースタッフ美術部	Art	J.C.Staff Art Department	
+25	276	347	122	16	w		廣瀬義憲		Yoshinori Hirose	
+25	276	347	150	16	w		黒田友範		Tomonori Kuroda	
+25	276	347	178	16	w		池端紀子		Noriko Ikehata	
+25	276	347	206	16	w		丹伊田輝彦		Teruhiko Niida	
+25	276	347	234	16	w		平柳 悟		Satoru Hirayanagi	
+25	276	347	290	16	w		花田千恵子		Chieko Hanada	
+25	276	347	318	16	w		エコーフィルムズ		Echo Films	
+25	276	347	374	16	w	製作担当	須甲和彦	Production Manager	Kazuhiko Suko	(?)
+26	282	355	176	16	w	デバック	松田卓郎	Debugging	Takuro Matsuda	
+26	282	355	204	16	w		鈴木寿樹		Toshiki Suzuki	
+26	282	355	232	16	w		宮本茂雄（株式会社ドリームス）		Shigeo Miyamoto (Dreams Co., Ltd.)	
+26	282	355	260	16	w		柴田直樹（株式会社ドリームス）		Naoki Shibata (Dreams Co., Ltd.)	
+26	282	355	288	16	w		國井哲明（株式会社ドリームス）		Tetsuaki Kunii (Dreams Co., Ltd.)	
+26	282	355	345	16	w	広報・宣伝	中田知宏	PR / Publicity	Tomohiro Nakata	
+26	282	355	401	16	w	ＳＰＥＣＩＡＬＴＨＡＮＫＳ	神村靖弘（GAINAX）	Special Thanks	Yasuhiro Kamimura (GAINAX)	
+26	282	355	429	16	w		小林信彦（GAINAX）		Nobuhiko Kobayashi (GAINAX)	
+27	341	414	110	16	w	プロデューサー	平光良介	Producer	Ryosuke Hiramitsu	
+27	341	414	166	16	w	エグゼクティブプロデューサー	木谷高明	Executive Producer	Takaaki Kidani	
+28	282	355	298	16	w	企画・製作	ガイナックス	Planning & Production	GAINAX	
+28	282	355	354	16	w	製作・販売	ブロッコリー	Production & Sales	BROCCOLI	

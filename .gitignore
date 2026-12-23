@@ -1,0 +1,13 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.xdelta
+work/
+captures/
+out/
+script/ja/
+script/*.xlsx
+# Python / misc
+__pycache__/
+*.pyc
+CLAUDE_CODE_PROMPT.md
