@@ -79,3 +79,6 @@
 - The user reviewed the game in PCSX2 ("Looks great, we'll release as v1.0"). Repository: github.com/shadwolf-labs/evagfsteel2-ps2-en
   (created by the user). Release disc = test_j.iso = clean build; checksums in README.md.
 - tools/review.py opens the test disc in a normal window with sound and controller, on its own memory card.
+- Clean-up after v1.0 (user's request): test pictures, scratch files, emulator states and the spare clean disc deleted (about 2 GB).
+  Kept: original .iso, test_j.iso (= v1.0), work/release, work/disc, work/scr, out/, script/, tools/, captures/pcsx2 (with the review
+  memory card).
