@@ -5,6 +5,8 @@ This is an English fan translation of *Shinseiki Evangelion: Koutetsu no Girlfri
 game is a visual novel set in a peaceful alternate timeline: Shinji's days at school with Asuka, his childhood
 friend, the new transfer student Rei, and Kaworu.
 
+**Also known as:** Koutetsu no Girlfriend 2nd. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
