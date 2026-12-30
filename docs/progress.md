@@ -82,3 +82,17 @@
 - Clean-up after v1.0 (user's request): test pictures, scratch files, emulator states and the spare clean disc deleted (about 2 GB).
   Kept: original .iso, test_j.iso (= v1.0), work/release, work/disc, work/scr, out/, script/, tools/, captures/pcsx2 (with the review
   memory card).
+
+## 2026-12-27 - caught up (notes read only, nothing built or released)
+- Since v1.0: on 2026-12-24 the patch on GitHub was replaced by a smaller one, same name and version (1,974,813 bytes instead of
+  8,938,365, according to Small patches\plan.json; GitHub itself not re-checked today). The one in work/release is the old, bigger one: don't upload it.
+- Open: tools/release.py still uses the old vcdiff.py, not smallpatch.py; CLAUDE.md (patch rules) and tools/smallpatch.py are not
+  committed; this folder is one README commit behind GitHub (pull before pushing). No real-PS2 test is recorded.
+- Next step: nothing pending from the user's review; tidy the items above when the user agrees.
+
+## 2026-12-27 - user report "didn't work on Batocera with PCSX2" (no details given)
+- Downloaded the v1.0 patch from GitHub, applied it to the original: result identical to test_j.iso (SHA-1 6c7934c6...). In the hidden
+  PCSX2 2.8.2 (Windows, fast boot) that copy reached the title, a new game and the first dialogue.
+- Full BIOS boot (-slowboot) with our European BIOS: stops at the BIOS menu, and the untouched Japanese disc does exactly the same.
+  Cause is a guess (BIOS region check). Batocera's wiki: its "SHOW BIOS BOOTLOGO" option (ps2.fullboot) off = more games boot.
+- Not tested: Batocera itself / Linux PCSX2, a USA or Japanese BIOS. Next step: ask the reporter for details.
